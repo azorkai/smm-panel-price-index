@@ -12,6 +12,7 @@ authors:
     website: "https://panelcompare.com"
     email: "hello@panelcompare.com"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24519005"
 url: "https://panelcompare.com/price-index"
 repository-code: "https://github.com/panelcompare/smm-panel-price-index"
 keywords:
