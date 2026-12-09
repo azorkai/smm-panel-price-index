@@ -1,0 +1,531 @@
+{
+  "profile": "data-package",
+  "name": "smm-panel-price-index",
+  "id": "https://doi.org/10.5281/zenodo.24519005",
+  "title": "SMM Panel Price Index",
+  "description": "Daily price index for SMM panels: per-service prices per 1,000 units, plus panel, service and platform tables, from panelcompare.com open data.",
+  "homepage": "https://panelcompare.com/price-index",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "PanelCompare",
+      "path": "https://panelcompare.com",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "path": "data/price-index.csv",
+      "name": "price-index",
+      "title": "Price index, latest day",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform_slug",
+            "type": "string"
+          },
+          {
+            "name": "platform",
+            "type": "string"
+          },
+          {
+            "name": "service_slug",
+            "type": "string"
+          },
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "day",
+            "type": "date"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "min_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "p25_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "median_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "p75_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "max_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "panels_sampled",
+            "type": "integer"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "quotable_min_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "quotable_max_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "comparable",
+            "type": "boolean"
+          },
+          {
+            "name": "computed_at",
+            "type": "datetime"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/panel-facts.csv",
+      "name": "panel-facts",
+      "title": "Per-panel domain and activity facts",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "domain_registered",
+            "type": "date"
+          },
+          {
+            "name": "domain_age_years",
+            "type": "number"
+          },
+          {
+            "name": "domain_expires",
+            "type": "date"
+          },
+          {
+            "name": "registrar",
+            "type": "string"
+          },
+          {
+            "name": "registry_source",
+            "type": "string"
+          },
+          {
+            "name": "tls_issuer",
+            "type": "string"
+          },
+          {
+            "name": "tls_valid_to",
+            "type": "date"
+          },
+          {
+            "name": "tranco_rank",
+            "type": "integer"
+          },
+          {
+            "name": "tranco_list_day",
+            "type": "date"
+          },
+          {
+            "name": "order_counter",
+            "type": "integer"
+          },
+          {
+            "name": "order_counter_read",
+            "type": "date"
+          },
+          {
+            "name": "order_counter_status",
+            "type": "string"
+          },
+          {
+            "name": "order_counter_per_day",
+            "type": "number"
+          },
+          {
+            "name": "facts_checked",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/panels.csv",
+      "name": "panels",
+      "title": "Panels: stated and measured facts",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "min_deposit",
+            "type": "number"
+          },
+          {
+            "name": "software_name",
+            "type": "string"
+          },
+          {
+            "name": "software_confidence",
+            "type": "string"
+          },
+          {
+            "name": "service_count",
+            "type": "integer"
+          },
+          {
+            "name": "category_count",
+            "type": "integer"
+          },
+          {
+            "name": "cheapest_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "uptime_pct_30d",
+            "type": "number"
+          },
+          {
+            "name": "avg_response_ms",
+            "type": "integer"
+          },
+          {
+            "name": "feature_api",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_child_panel",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_drip_feed",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_refill",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_refill_days",
+            "type": "integer"
+          },
+          {
+            "name": "feature_cancel_button",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_geo_targeting",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_subscriptions",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_ticket_support",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_live_chat",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_email_support",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_mass_order",
+            "type": "boolean"
+          },
+          {
+            "name": "feature_mcp",
+            "type": "boolean"
+          },
+          {
+            "name": "payment_methods",
+            "type": "string"
+          },
+          {
+            "name": "platforms",
+            "type": "string"
+          },
+          {
+            "name": "languages",
+            "type": "string"
+          },
+          {
+            "name": "listed_since",
+            "type": "datetime"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/services.csv",
+      "name": "services",
+      "title": "Canonical services",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "platform_slug",
+            "type": "string"
+          },
+          {
+            "name": "platform",
+            "type": "string"
+          },
+          {
+            "name": "service_slug",
+            "type": "string"
+          },
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "demand_tier",
+            "type": "string"
+          },
+          {
+            "name": "reference_low_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "reference_median_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "reference_high_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "typical_order_min",
+            "type": "integer"
+          },
+          {
+            "name": "typical_order_max",
+            "type": "integer"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/platforms.csv",
+      "name": "platforms",
+      "title": "Platforms",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "services",
+            "type": "integer"
+          },
+          {
+            "name": "offerings",
+            "type": "integer"
+          },
+          {
+            "name": "panels_selling",
+            "type": "integer"
+          },
+          {
+            "name": "cheapest_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "history/price-index-history.csv",
+      "name": "price-index-history",
+      "title": "Price index history, one row per service per day",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "day",
+            "type": "date"
+          },
+          {
+            "name": "platform_slug",
+            "type": "string"
+          },
+          {
+            "name": "service_slug",
+            "type": "string"
+          },
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "min_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "median_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "max_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "quotable_min_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "quotable_max_price_per_1000",
+            "type": "number"
+          },
+          {
+            "name": "panels_sampled",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "history/stats-history.csv",
+      "name": "stats-history",
+      "title": "Index size per day",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "day",
+            "type": "date"
+          },
+          {
+            "name": "panels_total",
+            "type": "integer"
+          },
+          {
+            "name": "panels_active",
+            "type": "integer"
+          },
+          {
+            "name": "platforms",
+            "type": "integer"
+          },
+          {
+            "name": "canonical_services",
+            "type": "integer"
+          },
+          {
+            "name": "offerings",
+            "type": "integer"
+          }
+        ]
+      }
+    }
+  ]
+}

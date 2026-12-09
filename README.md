@@ -27,9 +27,24 @@ This repository is a dated, versioned mirror of that data, refreshed every night
 | `data/panel-facts.csv` / `.json` | Per panel: domain registration and expiry, registrar, TLS issuer, Tranco rank, and the daily movement of the order counter on its home page. |
 | `snapshots/price-index/YYYY-MM-DD.csv` | One frozen copy of `price-index.csv` per index day, never rewritten. |
 | `history/price-index-history.csv` | One row per service per day since 2026-09-07: min, median, max, quotable range and panels sampled. |
+| `data/panels.csv` / `.json` | One row per panel: domain, status, country, currency, detected panel software, catalogue size, cheapest listed price per 1,000, 30-day uptime, response time, feature flags (API, refill, drip-feed, ...), payment methods, platforms, languages, listing date. Measured or stated facts only. |
+| `data/services.csv` / `.json` | The canonical services: platform, unit, summary, demand tier, reference price range and typical order size. |
+| `data/platforms.csv` | One row per platform: services, offerings, panels selling, cheapest listed price per 1,000. |
+| `data/stats.json` | The site's headline counts (panels, platforms, services, offerings) as of the last refresh. |
+| `history/stats-history.csv` | One row per index day with those counts. |
+| `datapackage.json` | [Frictionless Data Package](https://specs.frictionlessdata.io/data-package/) descriptor of every CSV (fields and types), regenerated on each run. |
+| `docs/` | The static data site (see below), generated on each run. Do not edit by hand. |
 
 Daily price-change events (about 25,000 rows a day) are too large to mirror here. They are published per UTC day at
 `https://panelcompare.com/data/price-changes/YYYY-MM-DD.csv`.
+
+## Data site
+
+`docs/` holds a static site built from the files above by [`scripts/build_site.py`](scripts/build_site.py): a home
+page, one page per platform, one page per service with an inline chart of the median price over the full history,
+and a table of panels. It is served by GitHub Pages at https://panelcompare.github.io/smm-panel-price-index/
+(deploy from branch `main`, folder `/docs`). The pages carry schema.org `Dataset` markup so dataset search engines can
+index them. Nothing in `docs/` is hand-written; the nightly run rewrites it.
 
 ## Columns of `price-index.csv`
 

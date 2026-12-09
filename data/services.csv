@@ -1,0 +1,183 @@
+platform_slug,platform,service_slug,service,unit,demand_tier,reference_low_per_1000,reference_median_per_1000,reference_high_per_1000,typical_order_min,typical_order_max,url
+adult-tube,Adult Tube Sites,views,Adult Tube Sites Video Views,views,high,0.32,0.38,0.5,10,2147483647,https://panelcompare.com/services/adult-tube/views
+app-stores,App Stores (Google Play / App Store),installs,App Stores (Google Play / App Store) App Installs,installs,low,130,130,130,10,10000,https://panelcompare.com/services/app-stores/installs
+app-stores,App Stores (Google Play / App Store),ratings,App Stores (Google Play / App Store) Ratings / Reviews,ratings,low,0.5,2.5,15,5,5000,https://panelcompare.com/services/app-stores/ratings
+apple-music,Apple Music,plays,Apple Music Plays / Streams,plays,high,5.2,6.69,9.74,500,15000,https://panelcompare.com/services/apple-music/plays
+audiomack,Audiomack,followers,Audiomack Followers,followers,high,1,5,25,50,100000,https://panelcompare.com/services/audiomack/followers
+audiomack,Audiomack,plays,Audiomack Plays / Streams,plays,high,0.03,0.88,11.28,100,10000000,https://panelcompare.com/services/audiomack/plays
+behance,Behance,appreciations,Behance Appreciations (Likes),appreciations,low,47.11,48,48.92,5,1000,https://panelcompare.com/services/behance/appreciations
+behance,Behance,followers,Behance Followers,followers,high,88.51,90,91.91,5,1000,https://panelcompare.com/services/behance/followers
+bigo,Bigo Live,live-viewers,Bigo Live Live Viewers,live viewers,medium,0.07,2.12,33.8,10,20000,https://panelcompare.com/services/bigo/live-viewers
+clubhouse,Clubhouse,followers,Clubhouse Followers,followers,high,5.5,9.9,17.5,20,10000,https://panelcompare.com/services/clubhouse/followers
+clubhouse,Clubhouse,room-visitors,Clubhouse Room Visitors,room visitors,low,28.75,28.75,38.3,20,3500,https://panelcompare.com/services/clubhouse/room-visitors
+deezer,Deezer,followers,Deezer Followers / Likes,followers,high,0.49,0.63,1.81,20,1000000,https://panelcompare.com/services/deezer/followers
+deezer,Deezer,plays,Deezer Plays,plays,high,10,10,10,500,1000000,https://panelcompare.com/services/deezer/plays
+discord,Discord,boosts,Discord Server Boosts,boosts,low,1,5.02,25.42,1,1,https://panelcompare.com/services/discord/boosts
+discord,Discord,members-offline,Discord Server Members (offline),members offline,low,1.58,4.4,12,10,2700,https://panelcompare.com/services/discord/members-offline
+discord,Discord,members-online,Discord Server Members (online / real),members online,low,5.52,8,32,10,2000,https://panelcompare.com/services/discord/members-online
+discord,Discord,reactions,Discord Message Reactions / Emoji,reactions,low,4.02,9,20,10,3000,https://panelcompare.com/services/discord/reactions
+dribbble,Dribbble,engagement,Dribbble Views / Likes / Followers,engagement,low,0.5,0.5,0.94,25,500000,https://panelcompare.com/services/dribbble/engagement
+facebook,Facebook,comments,Facebook Comments,comments,medium,1.4,7.7,125,10,500000,https://panelcompare.com/services/facebook/comments
+facebook,Facebook,event-interested,Facebook Event Interested / Going,event interested,low,22.5,22.5,22.5,1,1500,https://panelcompare.com/services/facebook/event-interested
+facebook,Facebook,group-members,Facebook Group Members,members,medium,0.247,0.9,10.5,10,500000,https://panelcompare.com/services/facebook/group-members
+facebook,Facebook,live-views,Facebook Live Views,viewers,low,0.5,1.2,14.8,10,500000,https://panelcompare.com/services/facebook/live-views
+facebook,Facebook,page-followers,Facebook Page / Profile Followers,page followers,low,0.085,0.54,3.6,10,100000000,https://panelcompare.com/services/facebook/page-followers
+facebook,Facebook,page-likes,Facebook Page Likes,likes,high,0.25,1.21,5,10,1000000,https://panelcompare.com/services/facebook/page-likes
+facebook,Facebook,post-likes,Facebook Post Likes,likes,medium,0.088,0.51,1.9,10,1000000,https://panelcompare.com/services/facebook/post-likes
+facebook,Facebook,reactions,Facebook Reactions,reactions,low,0.0715,0.26,0.4,10,10000000,https://panelcompare.com/services/facebook/reactions
+facebook,Facebook,shares,Facebook Post Shares,shares,medium,0.85,1.28,20,100,2100000000,https://panelcompare.com/services/facebook/shares
+facebook,Facebook,video-views,Facebook Video Views,views,medium,0.0185,0.2,0.5,100,2100000000,https://panelcompare.com/services/facebook/video-views
+github,GitHub,comments,GitHub Issue / PR Comments,comments,medium,21.75,47,73.38,5,1000,https://panelcompare.com/services/github/comments
+github,GitHub,followers,GitHub Profile Followers,followers,high,108.72,115,122.3,5,1000,https://panelcompare.com/services/github/followers
+github,GitHub,stars,GitHub Stars / Watch / Forks,stars,low,54.69,59.96,65.23,5,1000,https://panelcompare.com/services/github/stars
+instagram,Instagram,channel-members,Instagram Broadcast Channel Members,channel members,low,0.7,1.23,120,10,1000000,https://panelcompare.com/services/instagram/channel-members
+instagram,Instagram,comments,Instagram Comments,comments,medium,1.5,10.8,78.65,10,10000,https://panelcompare.com/services/instagram/comments
+instagram,Instagram,followers,Instagram Followers,followers,high,0.63,1.9,25,10,1000000,https://panelcompare.com/services/instagram/followers
+instagram,Instagram,impressions,Instagram Impressions,impressions,low,0.1,0.2,1.5,100,1000000,https://panelcompare.com/services/instagram/impressions
+instagram,Instagram,likes,Instagram Likes,likes,high,0.025,0.15,4,10,5000000,https://panelcompare.com/services/instagram/likes
+instagram,Instagram,live-views,Instagram Live Views,viewers,low,1.2,19.28,39,10,100000,https://panelcompare.com/services/instagram/live-views
+instagram,Instagram,mentions,Instagram Mentions,mentions,low,1,4.8,30,1000,100000,https://panelcompare.com/services/instagram/mentions
+instagram,Instagram,profile-visits,Instagram Profile Visits,profile visits,low,0.15,0.3,2.5,100,500000,https://panelcompare.com/services/instagram/profile-visits
+instagram,Instagram,reach,Instagram Reach,reach,low,0.2,0.3,3,100,500000,https://panelcompare.com/services/instagram/reach
+instagram,Instagram,reels-views,Instagram Reels Views,views,high,0.002,0.02,0.2,100,50000000,https://panelcompare.com/services/instagram/reels-views
+instagram,Instagram,saves,Instagram Saves,saves,low,0.06,0.16,0.25,10,1000000,https://panelcompare.com/services/instagram/saves
+instagram,Instagram,shares,Instagram Shares,shares,low,0.01,0.17,7.09,10,100000000,https://panelcompare.com/services/instagram/shares
+instagram,Instagram,story-views,Instagram Story Views,views,medium,0.08,0.15,24.5,10,200000,https://panelcompare.com/services/instagram/story-views
+instagram,Instagram,tv-views,Instagram IGTV / TV Views,tv views,low,0.002,0.05,0.2,100,10000000,https://panelcompare.com/services/instagram/tv-views
+instagram,Instagram,views,Instagram Video Views,views,high,0.0009,0.02,0.2,100,100000000,https://panelcompare.com/services/instagram/views
+kick,Kick,chatters,Kick Chatters / Chat Room,chatters,low,1.8,6,14,5,1000000,https://panelcompare.com/services/kick/chatters
+kick,Kick,followers,Kick Followers,followers,low,1.6,5.15,38,10,100000,https://panelcompare.com/services/kick/followers
+kick,Kick,live-viewers,Kick Live Viewers,viewers,low,0.35,1.92,6.5,10,100000,https://panelcompare.com/services/kick/live-viewers
+kick,Kick,views,Kick VOD / Clip Views,views,high,0.02,0.05,0.8,10,1500000,https://panelcompare.com/services/kick/views
+likee,Likee,followers,Likee Followers,followers,high,6.78,10,18.5,10,50000,https://panelcompare.com/services/likee/followers
+likee,Likee,likes,Likee Likes / Shares,likes,high,1.3,3,6.95,10,50000,https://panelcompare.com/services/likee/likes
+likee,Likee,views,Likee Views,views,high,0.94,1.15,1.3,10,50000,https://panelcompare.com/services/likee/views
+line,LINE,official-account-followers,LINE Official Account / VOOM Followers,official account followers,low,25,62.1,99.75,20,6500000,https://panelcompare.com/services/line/official-account-followers
+line,LINE,openchat-members,LINE OpenChat Group Members,openchat members,low,164.88,188.63,227.82,20,5000,https://panelcompare.com/services/line/openchat-members
+linkedin,LinkedIn,comments,LinkedIn Comments,comments,medium,5.4,34,261,5,1000,https://panelcompare.com/services/linkedin/comments
+linkedin,LinkedIn,company-followers,LinkedIn Company Page Followers,company followers,low,9,21.75,45.5,50,20000,https://panelcompare.com/services/linkedin/company-followers
+linkedin,LinkedIn,connections,LinkedIn Connections,connections,low,22,55,102,10,20000,https://panelcompare.com/services/linkedin/connections
+linkedin,LinkedIn,endorsements,LinkedIn Skill Endorsements,endorsements,low,138,250,320,10,10000,https://panelcompare.com/services/linkedin/endorsements
+linkedin,LinkedIn,group-members,LinkedIn Group Members / Newsletter Subscribers,group members,low,25,69,130,10,15000,https://panelcompare.com/services/linkedin/group-members
+linkedin,LinkedIn,post-likes,LinkedIn Post Reactions,reactions,low,8,16.5,50,10,10000,https://panelcompare.com/services/linkedin/post-likes
+linkedin,LinkedIn,profile-followers,LinkedIn Profile Followers,profile followers,low,11,25,85,10,20000,https://panelcompare.com/services/linkedin/profile-followers
+linkedin,LinkedIn,shares,LinkedIn Shares / Reposts,shares,medium,13,43.5,78,5,10000,https://panelcompare.com/services/linkedin/shares
+medium,Medium,claps,Medium Claps,claps,low,4.2,18,30.39,5,2000,https://panelcompare.com/services/medium/claps
+medium,Medium,followers,Medium Followers,followers,high,59.25,60,61.53,5,2000,https://panelcompare.com/services/medium/followers
+mixcloud,Mixcloud,engagement,Mixcloud Followers / Likes / Reposts,engagement,low,3.75,3.88,6,20,50000,https://panelcompare.com/services/mixcloud/engagement
+mixcloud,Mixcloud,plays,Mixcloud Plays,plays,high,0.94,1,1,20,6500000,https://panelcompare.com/services/mixcloud/plays
+onlyfans,OnlyFans,comments,OnlyFans Custom Comments,comments,medium,64.6,64.6,64.6,10,250,https://panelcompare.com/services/onlyfans/comments
+onlyfans,OnlyFans,subscribers,OnlyFans Subscribers / Likes (packages),subscribers,high,18,25,250,1,1,https://panelcompare.com/services/onlyfans/subscribers
+pinterest,Pinterest,board-followers,Pinterest Board Followers,board followers,low,2,2,2,20,100000,https://panelcompare.com/services/pinterest/board-followers
+pinterest,Pinterest,comments,Pinterest Comments,comments,medium,22,35,49,10,1000,https://panelcompare.com/services/pinterest/comments
+pinterest,Pinterest,followers,Pinterest Followers,followers,low,2,11.5,75,20,10000,https://panelcompare.com/services/pinterest/followers
+pinterest,Pinterest,likes,Pinterest Pin Reactions,likes,high,1.42,2.21,23.5,10,500000,https://panelcompare.com/services/pinterest/likes
+pinterest,Pinterest,saves,Pinterest Saves,saves,low,1.58,2.85,16,10,20000,https://panelcompare.com/services/pinterest/saves
+pinterest,Pinterest,video-views,Pinterest Video Pin Views,video views,low,2.21,2.21,2.21,10,50000,https://panelcompare.com/services/pinterest/video-views
+quora,Quora,answer-views,Quora Answer Views,answer views,low,0.17,0.75,0.8,100,100000000,https://panelcompare.com/services/quora/answer-views
+quora,Quora,followers,Quora Followers / Question Follows,followers,high,82.8,82.8,82.8,5,1000,https://panelcompare.com/services/quora/followers
+quora,Quora,upvotes,Quora Answer Upvotes,upvotes,low,2300,2300,2300,5,1000,https://panelcompare.com/services/quora/upvotes
+reddit,Reddit,comments,Reddit Comments,comments,medium,12,25,180,5,1000,https://panelcompare.com/services/reddit/comments
+reddit,Reddit,downvotes,Reddit Downvotes,downvotes,low,12,27,38,3,1000,https://panelcompare.com/services/reddit/downvotes
+reddit,Reddit,followers,Reddit Profile Followers,followers,high,9.9,50,106,5,10000,https://panelcompare.com/services/reddit/followers
+reddit,Reddit,subscribers,Reddit Subreddit Members,subscribers,high,1.22,7.2,98,5,5000,https://panelcompare.com/services/reddit/subscribers
+reddit,Reddit,upvotes,Reddit Post / Comment Upvotes,upvotes,low,6.79,15,35,5,1000,https://panelcompare.com/services/reddit/upvotes
+reddit,Reddit,views,Reddit Post Views,views,high,0.05,0.12,0.5,100,100000000,https://panelcompare.com/services/reddit/views
+reviews,Business Reviews (Trustpilot / Google / TripAdvisor),google-reviews,Business Reviews (Trustpilot / Google / TripAdvisor) Google Business / Maps Reviews,google reviews,low,500,4000,7990,1,1000,https://panelcompare.com/services/reviews/google-reviews
+reviews,Business Reviews (Trustpilot / Google / TripAdvisor),other-review-sites,Business Reviews (Trustpilot / Google / TripAdvisor) TripAdvisor and other review platforms,other review sites,low,2000,5000,8000,1,1000,https://panelcompare.com/services/reviews/other-review-sites
+reviews,Business Reviews (Trustpilot / Google / TripAdvisor),trustpilot-reviews,Business Reviews (Trustpilot / Google / TripAdvisor) Trustpilot Reviews,trustpilot reviews,low,2000,6250,10000,1,1000,https://panelcompare.com/services/reviews/trustpilot-reviews
+roblox,Roblox,followers,Roblox Followers,followers,high,3,6.89,30.28,10,100000,https://panelcompare.com/services/roblox/followers
+rumble,Rumble,likes,Rumble Likes,likes,high,18,18,18,10,10000,https://panelcompare.com/services/rumble/likes
+rumble,Rumble,live-viewers,Rumble Live Viewers,live viewers,medium,30.86,37,141,10,3000,https://panelcompare.com/services/rumble/live-viewers
+rumble,Rumble,subscribers,Rumble Subscribers / Followers,subscribers,high,16,16,16,20,10000,https://panelcompare.com/services/rumble/subscribers
+rumble,Rumble,views,Rumble Video Views,views,high,0.6,1.28,1.95,1000,1000000,https://panelcompare.com/services/rumble/views
+shazam,Shazam,plays,Shazam Shazams / Plays,plays,high,1.93,5,15,300,500000,https://panelcompare.com/services/shazam/plays
+snapchat,Snapchat,followers,Snapchat Followers,followers,low,16.8,34.24,82,50,20000,https://panelcompare.com/services/snapchat/followers
+snapchat,Snapchat,spotlight-views,Snapchat Spotlight Views,spotlight views,low,3,30,112,100,1000000,https://panelcompare.com/services/snapchat/spotlight-views
+snapchat,Snapchat,story-views,Snapchat Story Views,views,low,21,44,78.4,100,100000,https://panelcompare.com/services/snapchat/story-views
+soundcloud,SoundCloud,comments,SoundCloud Comments,comments,medium,10,46,150,5,1000,https://panelcompare.com/services/soundcloud/comments
+soundcloud,SoundCloud,downloads,SoundCloud Downloads,downloads,low,0.6,0.6,0.6,100,10000000,https://panelcompare.com/services/soundcloud/downloads
+soundcloud,SoundCloud,followers,SoundCloud Followers,followers,low,3.75,12.42,42.25,20,10000,https://panelcompare.com/services/soundcloud/followers
+soundcloud,SoundCloud,likes,SoundCloud Likes,likes,low,1.5,13.27,25.7,10,10000,https://panelcompare.com/services/soundcloud/likes
+soundcloud,SoundCloud,plays,SoundCloud Plays,plays,medium,0.3,1.73,15,100,100000000,https://panelcompare.com/services/soundcloud/plays
+soundcloud,SoundCloud,reposts,SoundCloud Reposts,reposts,low,3.75,12.02,47,10,100000,https://panelcompare.com/services/soundcloud/reposts
+spotify,Spotify,album-plays,Spotify Album Plays,album plays,low,0.15,0.35,2.28,500,20000000,https://panelcompare.com/services/spotify/album-plays
+spotify,Spotify,followers,Spotify Followers,followers,medium,0.28,1,8,100,1000000,https://panelcompare.com/services/spotify/followers
+spotify,Spotify,monthly-listeners,Spotify Monthly Listeners,listeners,medium,0.99,1.08,3.5,500,20000000,https://panelcompare.com/services/spotify/monthly-listeners
+spotify,Spotify,playlist-followers,Spotify Playlist Followers,followers,low,0.3,0.69,5.5,20,1000000,https://panelcompare.com/services/spotify/playlist-followers
+spotify,Spotify,playlist-plays,Spotify Playlist Plays,playlist plays,low,0.25,0.86,3,1000,2000000,https://panelcompare.com/services/spotify/playlist-plays
+spotify,Spotify,plays,Spotify Plays,plays,high,0.23,0.69,1.24,500,20000000,https://panelcompare.com/services/spotify/plays
+spotify,Spotify,podcast-plays,Spotify Podcast / Episode Plays,podcast plays,low,0.14,0.15,1.79,500,20000000,https://panelcompare.com/services/spotify/podcast-plays
+spotify,Spotify,saves,Spotify Saves,saves,low,0.25,0.35,3.1,100,1000000,https://panelcompare.com/services/spotify/saves
+steam,Steam,comments,Steam Profile Comments / Rep,comments,medium,1.69,27,54,25,5000,https://panelcompare.com/services/steam/comments
+steam,Steam,likes-favorites,Steam Likes / Favourites,likes favorites,low,1.49,1.59,1.69,25,5000,https://panelcompare.com/services/steam/likes-favorites
+telegram,Telegram,bot-starts,Telegram Bot Starts / Subscribers,bot starts,low,0.2,2.6,13,50,100000,https://panelcompare.com/services/telegram/bot-starts
+telegram,Telegram,channel-members,Telegram Channel Members,channel members,low,0.28,1,12,100,200000,https://panelcompare.com/services/telegram/channel-members
+telegram,Telegram,comments,Telegram Post Comments,comments,medium,1.3,3.6,7.6,10,30000,https://panelcompare.com/services/telegram/comments
+telegram,Telegram,group-members,Telegram Group Members,members,medium,0.32,1.95,13,10,50000,https://panelcompare.com/services/telegram/group-members
+telegram,Telegram,post-views,Telegram Post Views,views,high,0.009,0.12,0.6,10,1000000,https://panelcompare.com/services/telegram/post-views
+telegram,Telegram,premium-members,Telegram Premium Members,premium members,low,3.42,10.98,28.4,100,50000,https://panelcompare.com/services/telegram/premium-members
+telegram,Telegram,premium-stars,Telegram Telegram Stars,premium stars,low,20,24,54,50,1000000,https://panelcompare.com/services/telegram/premium-stars
+telegram,Telegram,reactions-negative,Telegram Reactions (negative / dislike),reactions negative,low,0.013,0.06,0.75,10,200000,https://panelcompare.com/services/telegram/reactions-negative
+telegram,Telegram,reactions-positive,Telegram Reactions (positive),reactions positive,low,0.009,0.04,0.15,10,1000000,https://panelcompare.com/services/telegram/reactions-positive
+telegram,Telegram,shares-forwards,Telegram Post Shares / Forwards,shares forwards,low,0.02,0.1,1.2,10,300000,https://panelcompare.com/services/telegram/shares-forwards
+telegram,Telegram,story-views,Telegram Story Views,story views,medium,0.09,0.24,0.8,10,125000,https://panelcompare.com/services/telegram/story-views
+telegram,Telegram,votes,Telegram Poll Votes,votes,low,0.19,0.5,2,10,100000,https://panelcompare.com/services/telegram/votes
+threads,Threads,comments,Threads Replies,comments,medium,7.5,15,220,5,1000,https://panelcompare.com/services/threads/comments
+threads,Threads,followers,Threads Followers,followers,medium,1.5,2.5,21.75,100,20000,https://panelcompare.com/services/threads/followers
+threads,Threads,likes,Threads Likes,likes,low,1.5,7.3,21,10,20000,https://panelcompare.com/services/threads/likes
+threads,Threads,reposts,Threads Reposts / Reshares,reposts,low,2.5,7.5,21.75,10,35000,https://panelcompare.com/services/threads/reposts
+threads,Threads,views,Threads Views,views,low,0.5,1,2,10,5000,https://panelcompare.com/services/threads/views
+tidal,Tidal / Napster,plays,Tidal / Napster Plays / Video Plays,plays,high,5,11.02,75.6,100,1000000,https://panelcompare.com/services/tidal/plays
+tiktok,TikTok,comments,TikTok Comments,comments,medium,1.08,6.62,20,10,100000,https://panelcompare.com/services/tiktok/comments
+tiktok,TikTok,favorites,TikTok Favourites,favorites,low,0.02,0.1,0.6,10,5000000,https://panelcompare.com/services/tiktok/favorites
+tiktok,TikTok,followers,TikTok Followers,followers,high,1.13,1.8,19.9,10,10000000,https://panelcompare.com/services/tiktok/followers
+tiktok,TikTok,likes,TikTok Likes,likes,high,0.14,0.4,5.17,10,5000000,https://panelcompare.com/services/tiktok/likes
+tiktok,TikTok,live-likes,TikTok Live Likes,live likes,low,0.06,0.09,0.12,100,1000000,https://panelcompare.com/services/tiktok/live-likes
+tiktok,TikTok,live-views,TikTok Live Views,viewers,medium,0.8,13,20,10,100000,https://panelcompare.com/services/tiktok/live-views
+tiktok,TikTok,saves,TikTok Saves,saves,low,0.01,0.08,0.4,10,5000000,https://panelcompare.com/services/tiktok/saves
+tiktok,TikTok,shares,TikTok Shares,shares,medium,0.013,0.15,1,10,10000000,https://panelcompare.com/services/tiktok/shares
+tiktok,TikTok,views,TikTok Views,views,high,0.0001,0.16,0.7,100,100000000,https://panelcompare.com/services/tiktok/views
+tumblr,Tumblr,content-sharing,Tumblr Reblogs / Content Sharing,content sharing,low,81.7,108.72,217.43,10,1000,https://panelcompare.com/services/tumblr/content-sharing
+twitch,Twitch,channel-views,Twitch Channel Views,channel views,low,0.6,1.43,1.63,100,100000000,https://panelcompare.com/services/twitch/channel-views
+twitch,Twitch,chatters,Twitch Chatters / Chat Bots,chatters,low,1.14,14,230,5,3000,https://panelcompare.com/services/twitch/chatters
+twitch,Twitch,clip-views,Twitch Clip / Video Views,clip views,low,0.06,0.56,3.8,10,1000000,https://panelcompare.com/services/twitch/clip-views
+twitch,Twitch,followers,Twitch Followers,followers,medium,0.13,0.3,3.1,20,50000,https://panelcompare.com/services/twitch/followers
+twitch,Twitch,live-viewers-1h,Twitch Live Viewers (1 hour),live viewers 1h,low,0.87,1.78,10,5,40000,https://panelcompare.com/services/twitch/live-viewers-1h
+twitch,Twitch,live-viewers-multi-hour,Twitch Live Viewers (2-4 hours),live viewers multi hour,low,2.3,5.28,23,5,40000,https://panelcompare.com/services/twitch/live-viewers-multi-hour
+twitter,X (Twitter),bookmarks,X (Twitter) Bookmarks,bookmarks,low,1.16,3,36,100,10000,https://panelcompare.com/services/twitter/bookmarks
+twitter,X (Twitter),comments,X (Twitter) Replies,replies,low,29,48,115,5,250,https://panelcompare.com/services/twitter/comments
+twitter,X (Twitter),community-members,X (Twitter) Community Members,community members,low,2.4,7,59.25,50,5000,https://panelcompare.com/services/twitter/community-members
+twitter,X (Twitter),followers,X (Twitter) Followers,followers,high,0.6,5,45,10,100000,https://panelcompare.com/services/twitter/followers
+twitter,X (Twitter),likes,X (Twitter) Likes,likes,medium,0.5,3,25,10,50000,https://panelcompare.com/services/twitter/likes
+twitter,X (Twitter),poll-votes,X (Twitter) Poll Votes,poll votes,low,0.24,3,10,20,100000,https://panelcompare.com/services/twitter/poll-votes
+twitter,X (Twitter),profile-clicks,X (Twitter) Profile / Detail / Hashtag Clicks,profile clicks,low,0.005,0.05,0.55,100,100000000,https://panelcompare.com/services/twitter/profile-clicks
+twitter,X (Twitter),retweets,X (Twitter) Reposts,reposts,medium,0.55,3.6,35,10,25000,https://panelcompare.com/services/twitter/retweets
+twitter,X (Twitter),space-listeners,X (Twitter) Spaces Listeners,space listeners,low,0.13,1.3,25,10,50000,https://panelcompare.com/services/twitter/space-listeners
+twitter,X (Twitter),views,X (Twitter) Views,views,medium,0.008,0.07,1.4,100,100000000,https://panelcompare.com/services/twitter/views
+vimeo,Vimeo,followers,Vimeo Followers / Likes,followers,high,4.76,4.76,6.24,100,100000,https://panelcompare.com/services/vimeo/followers
+vimeo,Vimeo,views,Vimeo Views,views,high,0.47,0.72,0.96,100,100000,https://panelcompare.com/services/vimeo/views
+vk,VK (VKontakte),followers,VK (VKontakte) Followers / Subscribers,followers,high,0.35,0.71,14.5,10,100000,https://panelcompare.com/services/vk/followers
+vk,VK (VKontakte),likes,VK (VKontakte) Likes,likes,high,0.3,0.7,3,10,100000,https://panelcompare.com/services/vk/likes
+vk,VK (VKontakte),views,VK (VKontakte) Post / Video Views,views,high,0.0026,0.01,0.05,10,100000,https://panelcompare.com/services/vk/views
+website-traffic,Website Traffic,ai-referrer-traffic,Website Traffic AI-Referrer Traffic (ChatGPT / Perplexity / Gemini / Claude / Grok),ai referrer traffic,low,1,1,1,500,1000000,https://panelcompare.com/services/website-traffic/ai-referrer-traffic
+website-traffic,Website Traffic,direct-traffic,Website Traffic Direct / No-referrer Traffic,direct traffic,low,0.14,0.3,0.98,100,1000000,https://panelcompare.com/services/website-traffic/direct-traffic
+website-traffic,Website Traffic,geo-targeted-traffic,Website Traffic Geo-Targeted Traffic,geo targeted traffic,low,0.28,0.91,3.63,500,1000000,https://panelcompare.com/services/website-traffic/geo-targeted-traffic
+website-traffic,Website Traffic,referral-traffic,Website Traffic Referral / Social Traffic,referral traffic,low,0.15,0.41,1.8,500,1000000,https://panelcompare.com/services/website-traffic/referral-traffic
+website-traffic,Website Traffic,residential-real-traffic,Website Traffic Residential / Real-visitor Traffic,residential real traffic,low,0.45,2,6.3,100,1000000,https://panelcompare.com/services/website-traffic/residential-real-traffic
+website-traffic,Website Traffic,search-traffic,Website Traffic Search / Keyword Traffic,search traffic,low,0.28,0.53,4,500,1000000,https://panelcompare.com/services/website-traffic/search-traffic
+website-traffic,Website Traffic,worldwide-traffic,Website Traffic Worldwide Traffic,worldwide traffic,low,0.14,0.5,1,500,1000000,https://panelcompare.com/services/website-traffic/worldwide-traffic
+whatsapp,WhatsApp Channels,channel-followers,WhatsApp Channels Channel Followers / Members,channel followers,low,0.8,2.04,25.8,10,50000,https://panelcompare.com/services/whatsapp/channel-followers
+whatsapp,WhatsApp Channels,channel-reactions,WhatsApp Channels Channel Post Reactions,channel reactions,low,0.02,1,2.3,10,50000,https://panelcompare.com/services/whatsapp/channel-reactions
+youtube,YouTube,comments,YouTube Comments,comments,low,0.78,5.4,35,5,500000,https://panelcompare.com/services/youtube/comments
+youtube,YouTube,dislikes,YouTube Dislikes,dislikes,low,0.13,0.25,0.5,5,100000,https://panelcompare.com/services/youtube/dislikes
+youtube,YouTube,likes,YouTube Likes,likes,high,0.2,1.08,5.1,10,500000,https://panelcompare.com/services/youtube/likes
+youtube,YouTube,live-stream-views,YouTube Live Stream Viewers,live stream views,low,0.1,0.75,24,10,500000,https://panelcompare.com/services/youtube/live-stream-views
+youtube,YouTube,playlist-views,YouTube Playlist Views,playlist views,low,1.03,8.75,70,100,5000,https://panelcompare.com/services/youtube/playlist-views
+youtube,YouTube,premiere-views,YouTube Premiere Views,premiere views,low,1.08,1.8,3.46,1000,500000,https://panelcompare.com/services/youtube/premiere-views
+youtube,YouTube,shares,YouTube Shares,shares,low,0.145,0.56,1.1,50,500000000,https://panelcompare.com/services/youtube/shares
+youtube,YouTube,shorts-likes,YouTube Shorts Likes,shorts likes,low,3.3,3.38,6.91,10,300000,https://panelcompare.com/services/youtube/shorts-likes
+youtube,YouTube,shorts-views,YouTube Shorts Views,shorts views,low,0.55,1,7.05,10,10000000,https://panelcompare.com/services/youtube/shorts-views
+youtube,YouTube,subscribers,YouTube Subscribers,subscribers,high,0.02,14.4,107.1,5,200000,https://panelcompare.com/services/youtube/subscribers
+youtube,YouTube,views,YouTube Views,views,high,0.21,0.9,12.1,100,100000000,https://panelcompare.com/services/youtube/views
+youtube,YouTube,watch-hours,YouTube Watch Hours,hours,medium,4,23.5,100,100,20000,https://panelcompare.com/services/youtube/watch-hours

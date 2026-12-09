@@ -6,7 +6,8 @@ abstract: >-
   Daily price index for SMM panels, the wholesale resellers behind social-media
   engagement services. Per canonical service: min, quartiles, median, max and a
   quotable range of prices per 1,000 units across 140+ panels, from 2026-09-07,
-  plus per-panel domain and activity facts.
+  plus per-panel domain and activity facts and tables of panels (catalogue
+  size, uptime, features), canonical services and platforms.
 authors:
   - name: "PanelCompare"
     website: "https://panelcompare.com"

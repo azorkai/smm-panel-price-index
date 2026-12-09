@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://panelcompare.github.io/smm-panel-price-index/sitemap.xml
