@@ -1,5 +1,7 @@
 # SMM Panel Price Index
 
+![SMM Panel Price Index: daily listed prices per 1,000 across SMM panels](assets/social-card.png)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24519005.svg)](https://doi.org/10.5281/zenodo.24519005)
 
 An open, daily price index for **SMM panels**, the wholesale resellers behind social-media engagement services
