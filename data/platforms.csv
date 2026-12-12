@@ -1,20 +1,20 @@
 slug,name,services,offerings,panels_selling,cheapest_per_1000,url
-instagram,Instagram,15,61853,111,0.0017,https://panelcompare.com/services/instagram
-tiktok,TikTok,9,41432,106,0.0058,https://panelcompare.com/services/tiktok
-youtube,YouTube,12,43382,103,0.14,https://panelcompare.com/services/youtube
-facebook,Facebook,10,37081,100,0.021,https://panelcompare.com/services/facebook
-twitter,X (Twitter),10,12976,98,0.0032,https://panelcompare.com/services/twitter
-telegram,Telegram,12,45149,104,0.005,https://panelcompare.com/services/telegram
+instagram,Instagram,15,64405,113,0.0015,https://panelcompare.com/services/instagram
+tiktok,TikTok,9,44609,109,0.006,https://panelcompare.com/services/tiktok
+youtube,YouTube,12,43849,105,0.14,https://panelcompare.com/services/youtube
+facebook,Facebook,10,39408,102,0.0208,https://panelcompare.com/services/facebook
+twitter,X (Twitter),10,13141,100,0.00312,https://panelcompare.com/services/twitter
+telegram,Telegram,12,46759,106,0.005,https://panelcompare.com/services/telegram
 spotify,Spotify,8,15898,70,0.095,https://panelcompare.com/services/spotify
-twitch,Twitch,6,3380,82,0.03,https://panelcompare.com/services/twitch
-linkedin,LinkedIn,8,2149,80,0.2304,https://panelcompare.com/services/linkedin
-threads,Threads,5,1034,63,0.5,https://panelcompare.com/services/threads
-snapchat,Snapchat,3,1306,61,1.0752,https://panelcompare.com/services/snapchat
+twitch,Twitch,6,3393,84,0.0285,https://panelcompare.com/services/twitch
+linkedin,LinkedIn,8,2212,82,0.2304,https://panelcompare.com/services/linkedin
+threads,Threads,5,1079,65,0.5,https://panelcompare.com/services/threads
+snapchat,Snapchat,3,1312,63,1.0752,https://panelcompare.com/services/snapchat
 pinterest,Pinterest,6,527,50,0.625,https://panelcompare.com/services/pinterest
-soundcloud,SoundCloud,6,973,52,0.25,https://panelcompare.com/services/soundcloud
+soundcloud,SoundCloud,6,975,53,0.25,https://panelcompare.com/services/soundcloud
 discord,Discord,4,439,56,1.045,https://panelcompare.com/services/discord
-reddit,Reddit,6,785,53,0.04,https://panelcompare.com/services/reddit
-kick,Kick,4,2960,72,0.05,https://panelcompare.com/services/kick
+reddit,Reddit,6,786,53,0.04,https://panelcompare.com/services/reddit
+kick,Kick,4,3000,74,0.05,https://panelcompare.com/services/kick
 rumble,Rumble,4,600,33,0.5472,https://panelcompare.com/services/rumble
 shazam,Shazam,1,79,24,1,https://panelcompare.com/services/shazam
 apple-music,Apple Music,1,85,29,1.75,https://panelcompare.com/services/apple-music
@@ -23,8 +23,8 @@ tidal,Tidal / Napster,1,43,11,4.725,https://panelcompare.com/services/tidal
 audiomack,Audiomack,2,645,41,0.2,https://panelcompare.com/services/audiomack
 mixcloud,Mixcloud,2,19,17,0.55,https://panelcompare.com/services/mixcloud
 vimeo,Vimeo,2,87,25,0.3,https://panelcompare.com/services/vimeo
-vk,VK (VKontakte),3,760,45,0.0126,https://panelcompare.com/services/vk
-whatsapp,WhatsApp Channels,2,2847,74,0.2757,https://panelcompare.com/services/whatsapp
+vk,VK (VKontakte),3,771,47,0.012,https://panelcompare.com/services/vk
+whatsapp,WhatsApp Channels,2,2976,76,0.2757,https://panelcompare.com/services/whatsapp
 quora,Quora,3,328,44,0.168,https://panelcompare.com/services/quora
 medium,Medium,2,95,24,3.125,https://panelcompare.com/services/medium
 github,GitHub,3,152,28,4.5,https://panelcompare.com/services/github
@@ -35,10 +35,10 @@ steam,Steam,2,29,5,1.49,https://panelcompare.com/services/steam
 roblox,Roblox,1,77,17,0.596,https://panelcompare.com/services/roblox
 behance,Behance,2,19,10,2.5,https://panelcompare.com/services/behance
 dribbble,Dribbble,1,0,0,,https://panelcompare.com/services/dribbble
-clubhouse,Clubhouse,2,247,26,1.6948,https://panelcompare.com/services/clubhouse
+clubhouse,Clubhouse,2,246,26,1.6948,https://panelcompare.com/services/clubhouse
 tumblr,Tumblr,1,23,5,37.23,https://panelcompare.com/services/tumblr
 onlyfans,OnlyFans,2,51,6,43.5708,https://panelcompare.com/services/onlyfans
 adult-tube,Adult Tube Sites,1,0,0,,https://panelcompare.com/services/adult-tube
 reviews,Business Reviews (Trustpilot / Google / TripAdvisor),3,564,35,,https://panelcompare.com/services/reviews
-app-stores,App Stores (Google Play / App Store),2,130,24,31.9602,https://panelcompare.com/services/app-stores
+app-stores,App Stores (Google Play / App Store),2,133,26,31.9602,https://panelcompare.com/services/app-stores
 website-traffic,Website Traffic,7,18359,68,0.075001,https://panelcompare.com/services/website-traffic
